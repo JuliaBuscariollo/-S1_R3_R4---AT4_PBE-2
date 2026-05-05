@@ -1,0 +1,419 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: PBE ATV 2
+meta:
+  id: wrk_545ef5bb83b64340b283069285e1af1c
+  created: 1774963849459
+  modified: 1774963849459
+  description: ""
+collection:
+  - name: categorias
+    meta:
+      id: fld_4da76a1ad7464b69829ec65701699891
+      created: 1774963874415
+      modified: 1775578100170
+      sortKey: -1774963874415
+      description: ""
+    children:
+      - url: localhost:8000/categorias/2
+        name: editar
+        meta:
+          id: req_b9f2b352cc7a42e88f8a3a42d4107593
+          created: 1774963878230
+          modified: 1774965543113
+          isPrivate: false
+          description: ""
+          sortKey: -1774963878230
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Sapatos",
+            	"descricao": "OS melhores sapatos"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias
+        name: selecionar
+        meta:
+          id: req_387375fb46fa45038b082f1d5c03c1aa
+          created: 1774963881999
+          modified: 1774964484881
+          isPrivate: false
+          description: ""
+          sortKey: -1774963881999
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias
+        name: criar
+        meta:
+          id: req_85937dc604c444e9a18cdb8d41c09359
+          created: 1774963886715
+          modified: 1774964373960
+          isPrivate: false
+          description: ""
+          sortKey: -1774963882099
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            		"nome": "Maquiagem",
+            		"descricao": "itens para maquiagem"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/4
+        name: New Request
+        meta:
+          id: req_e5c94fd7b2bb422f8562b010136844a6
+          created: 1774965555201
+          modified: 1774965581308
+          isPrivate: false
+          description: ""
+          sortKey: -1774963882199
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: produtos
+    meta:
+      id: fld_bb9fe51f59234538a019703fb70bd847
+      created: 1774974809294
+      modified: 1774974809294
+      sortKey: -1774974809294
+      description: ""
+    children:
+      - url: localhost:8000/produtos/1
+        name: deletar
+        meta:
+          id: req_280a36f5a2984115ae9b3baf7515122a
+          created: 1774974813291
+          modified: 1774979378892
+          isPrivate: false
+          description: ""
+          sortKey: -1774974813291
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos/1
+        name: atualizar
+        meta:
+          id: req_5adcedf8a170468aacc75e7b75ccded7
+          created: 1774974816185
+          modified: 1774980085304
+          isPrivate: false
+          description: ""
+          sortKey: -1774974816185
+        method: PUT
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "1"
+              description: ""
+              disabled: false
+            - name: nome
+              value: blush
+              description: ""
+              disabled: false
+            - name: valor
+              value: "14.90"
+              description: ""
+              disabled: false
+            - name: vinculoImagem
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\49205541842\Downloads\Blush Cremoso Stick Ruby Rose.jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos
+        name: listar
+        meta:
+          id: req_4bb13df657364812b273e2daf48b35e7
+          created: 1774974818409
+          modified: 1774979467640
+          isPrivate: false
+          description: ""
+          sortKey: -1774974818409
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos
+        name: "criar "
+        meta:
+          id: req_cfb8596ae40a47d3946ce19a55b9dfdf
+          created: 1774974820565
+          modified: 1774977577006
+          isPrivate: false
+          description: ""
+          sortKey: -1774974820565
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+            - name: nome
+              value: blusa
+              description: ""
+              disabled: false
+            - name: valor
+              value: "29.90"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\49205541842\Downloads\Blusa preta, básica ✨.jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: clientes
+    meta:
+      id: fld_b5e27020aac14b33910e03058a029e00
+      created: 1775578109210
+      modified: 1775578109210
+      sortKey: -1775578109210
+      description: ""
+    children:
+      - url: localhost:8000/clientes
+        name: criar clientes
+        meta:
+          id: req_96ab77d50ab14d169249b4a7d10625a5
+          created: 1775578112584
+          modified: 1776190019737
+          isPrivate: false
+          description: ""
+          sortKey: -1775578112584
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "liv",
+            	"cpf": "54541094878",
+            	"telefones": "1933956000",
+            	"cep": "13175561",
+            	"numero": "39",
+            	"complemento": "casa azul"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes/25
+        name: atualizar clientes
+        meta:
+          id: req_0fd3b52be9df4e05b95d2001e4e4306f
+          created: 1776180075259
+          modified: 1776186358063
+          isPrivate: false
+          description: ""
+          sortKey: -1776180075259
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "mari",
+            	"cpf": "35205910810",
+            	"telefones": "1999956066",
+            	"cep": "13380410",
+            	"numero": "82",
+            	"complemento": "casa cinza"
+            }
+        parameters:
+          - name: idEnd
+            value: "3"
+            description: ""
+            disabled: false
+          - name: idTel
+            value: "3"
+            description: ""
+            disabled: false
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes
+        name: listar clientes
+        meta:
+          id: req_59c1fe9832cd4f80a5bd855a65f7ebe2
+          created: 1776180232217
+          modified: 1776180823946
+          isPrivate: false
+          description: ""
+          sortKey: -1776180232217
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes/1
+        name: deletar clientes
+        meta:
+          id: req_82547c86ad67413ba5792430443ab44a
+          created: 1776180774434
+          modified: 1776189890878
+          isPrivate: false
+          description: ""
+          sortKey: -1776180774434
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_d3354c52a4fea0860bf7077276ebd45af9d1a877
+    created: 1774963849470
+    modified: 1774963849470
+environments:
+  name: Base Environment
+  meta:
+    id: env_d3354c52a4fea0860bf7077276ebd45af9d1a877
+    created: 1774963849465
+    modified: 1774963849465
+    isPrivate: false
